@@ -210,6 +210,17 @@
             #about {
                 scroll-margin-top: 55px; 
             }
+            /* --- ANIMACIONES DE NAVEGACIÓN --- */
+            @media (prefers-reduced-motion: no-preference) {
+                html { scroll-behavior: smooth; }
+                .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+                .reveal.visible { opacity: 1; transform: none; }
+            }
+            section { scroll-margin-top: 70px; }
+            .nav-link.active { color: #fff !important; border-bottom: 2px solid #fff; }
+            .lang-toggle { background: none; border: 1px solid rgba(255,255,255,0.35); color: #e0e0e0; border-radius: 999px; padding: 2px 12px; font-size: 0.8rem; letter-spacing: 1px; cursor: pointer; }
+            .lang-toggle:hover { border-color: #fff; color: #fff; }
+
         </style>
     </head>
     <body>
@@ -228,10 +239,11 @@
                 </button>
                 <div class="collapse navbar-collapse" id="navbarContent">
                     <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item"><a class="nav-link" href="#gamedev">Proyectos UI</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#art3d">Laboratorio 3D</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#art2d">Concept & Ilustración</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gamedev" data-i18n-en="UI Projects">Proyectos UI</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#art3d" data-i18n-en="3D Lab">Laboratorio 3D</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#art2d" data-i18n-en="Concept & Illustration">Concept & Ilustración</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about" data-i18n-en="About me">Sobre mí</a></li>
+                        <li class="nav-item d-flex align-items-center ms-lg-3 mt-2 mt-lg-0"><button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language / Cambiar idioma">EN</button></li>
                     </ul>
                 </div>
             </div>
@@ -248,7 +260,7 @@
                     Technical UI Artist & Developer • UI Design • 3D Worlds
                 </p>
                 
-                <a href="#gamedev" class="btn btn-outline-light mt-5 rounded-0 px-5 py-2" style="letter-spacing: 2px; font-size: 0.8rem;">
+                <a href="#gamedev" class="btn btn-outline-light mt-5 rounded-0 px-5 py-2" style="letter-spacing: 2px; font-size: 0.8rem;" data-i18n-en="VIEW UI PROJECTS">
                     VER PROYECTOS UI
                 </a>
             </div>
@@ -260,7 +272,7 @@
                     
                     <div class="col-lg-8 text-center">
                         <h2 class="h5 text-secondary text-uppercase mb-3" style="letter-spacing: 2px;">
-                            La persona detrás del código
+                            <span data-i18n-en="The person behind the code">La persona detrás del código</span>
                         </h2>
                         
                         <div class="mb-4">
@@ -273,11 +285,11 @@
                         </div>
                         
                         <h3 class="display-6 mb-4 text-white">
-                            Hola, soy Alberto. <br>
+                            <span data-i18n-en="Hi, I am Alberto.">Hola, soy Alberto.</span> <br>
                             <span style="color: #888;">Technical UI Artist & Developer.</span>
                         </h3>
                         
-                        <p class="lead text-secondary mb-4" style="font-size: 1.1rem; line-height: 1.8;">
+                        <p class="lead text-secondary mb-4" style="font-size: 1.1rem; line-height: 1.8;" data-i18n-html-en="I sit at the intersection of <strong>Art</strong> and <strong>Engineering</strong>. I do not just design pretty interfaces, I build the logic that makes them work.<br><br>Obsessed with optimization and with finding new workflows that take my 2D and 3D art to the next level. Currently in my 4th year of Video Game Development (URJC) and looking for an <strong>internship</strong> where I can add value from day one.">
                             Me sitúo en la intersección entre el <strong>Arte</strong> y la <strong>Ingeniería</strong>. 
                             No solo diseño interfaces bonitas, sino que construyo la lógica que las hace funcionar.
                             <br><br>
@@ -291,10 +303,10 @@
                                 <i class="bi bi-geo-alt me-2 text-white"></i> Madrid, ES
                             </div>
                             <div class="d-flex align-items-center">
-                                <i class="bi bi-translate me-2 text-white"></i> Esp / Eng
+                                <i class="bi bi-translate me-2 text-white"></i> <span data-i18n-en="Spanish / English">Esp / Eng</span>
                             </div>
                             <div class="d-flex align-items-center">
-                                <i class="bi bi-mortarboard me-2 text-white"></i> URJC Student
+                                <i class="bi bi-mortarboard me-2 text-white"></i> <span data-i18n-en="URJC Student">Estudiante URJC</span>
                             </div>
                         </div>
 
@@ -310,11 +322,11 @@
                         </div>
 
                         <a href="assets/docs/CV_Alberto_Lopez.pdf" target="_blank" class="btn btn-link text-white text-decoration-none border-bottom border-secondary pb-1">
-                            Descargar CV Completo <i class="bi bi-arrow-right ms-2"></i>
+                            <span data-i18n-en="Download full CV">Descargar CV Completo</span> <i class="bi bi-arrow-right ms-2"></i>
                         </a>
                         <div class="mt-4">
                             <a href="mailto:alberto.lopezgdc@gmail.com" class="btn btn-light rounded-pill px-4 py-2">
-                                <i class="bi bi-envelope me-2"></i>Contactar para prácticas
+                                <i class="bi bi-envelope me-2"></i><span data-i18n-en="Contact me for internships">Contactar para prácticas</span>
                             </a>
                         </div>
                     </div>
@@ -324,7 +336,7 @@
         
         <section id="gamedev" class="py-5">
             <div class="container my-5">
-                <h2 class="display-5 mb-5">UI & Desarrollo de juegos</h2>
+                <h2 class="display-5 mb-5" data-i18n-en="UI & Game Development">UI & Desarrollo de juegos</h2>
                 <div class="row g-4">
                     
                     <div class="col-md-6">
@@ -371,20 +383,20 @@
                             
                             <div class="d-flex flex-column flex-grow-1">
                                 <p class="text-secondary small mb-3">
-                                    Simulador de gestión de cafetería "Cozy" con mecánicas de Gachapón.
+                                    <span data-i18n-en="Cozy café management simulator with gacha mechanics.">Simulador de gestión de cafetería "Cozy" con mecánicas de Gachapón.</span>
                                 </p>
                                 <p class="text-secondary small mb-3">
-                                    <strong class="text-white">El reto:</strong> adaptar mecánicas de gestión y gachapón a interfaces de un solo clic sin perder el tono acogedor.
-                                    <strong class="text-white">El resultado:</strong> un sistema de más de 20 pantallas con identidad visual pastel/cartoon, funcionando en Unity.
+                                    <span data-i18n-html-en="<strong class=&quot;text-white&quot;>The challenge:</strong> adapting management and gacha mechanics to one-click interfaces without losing the cozy tone. <strong class=&quot;text-white&quot;>The result:</strong> a system of 20+ screens with a pastel/cartoon visual identity, running in Unity."><strong class="text-white">El reto:</strong> adaptar mecánicas de gestión y gachapón a interfaces de un solo clic sin perder el tono acogedor.
+                                    <strong class="text-white">El resultado:</strong> un sistema de más de 20 pantallas con identidad visual pastel/cartoon, funcionando en Unity.</span>
                                 </p>
                                 
-                                <strong class="text-white small mb-2">Mis Aportaciones:</strong>
+                                <strong class="text-white small mb-2" data-i18n-en="My contributions:">Mis Aportaciones:</strong>
                                 
                                 <ul class="small text-secondary ps-3 mb-4">
-                                    <li>Diseño integral de <strong>+20 pantallas de interfaz</strong> (Menús, HUD...).</li>
-                                    <li>Creación de identidad visual "Pastel/Cartoon" y assets.</li>
-                                    <li>Diseño de Personaje: "Gabriel" (Concepto y Expresiones).</li>
-                                    <li>UX: Adaptación de mecánicas complejas a interfaces de un solo clic.</li>
+                                    <li data-i18n-html-en="Full design of &lt;strong&gt;20+ interface screens&lt;/strong&gt; (menus, HUD...).">Diseño integral de <strong>+20 pantallas de interfaz</strong> (Menús, HUD...).</li>
+                                    <li data-i18n-html-en="Created the &quot;Pastel/Cartoon&quot; visual identity and assets.">Creación de identidad visual "Pastel/Cartoon" y assets.</li>
+                                    <li data-i18n-html-en="Character design: &quot;Gabriel&quot; (concept and expressions).">Diseño de Personaje: "Gabriel" (Concepto y Expresiones).</li>
+                                    <li data-i18n-html-en="UX: adapted complex mechanics to one-click interfaces.">UX: Adaptación de mecánicas complejas a interfaces de un solo clic.</li>
                                 </ul>
                             </div>
 
@@ -396,10 +408,10 @@
 
                             <div class="d-grid gap-2">
                                 <a href="https://mangostudiourjc.itch.io/catpuccino" target="_blank" class="btn btn-outline-light">
-                                    <i class="bi bi-controller me-2"></i> Jugar
+                                    <i class="bi bi-controller me-2"></i> <span data-i18n-en="Play">Jugar</span>
                                 </a>
                                 <a href="#art2d" class="btn btn-sm btn-link text-secondary text-decoration-none">
-                                    <i class="bi bi-person-badge me-1"></i> Ver Diseño de Gabriel
+                                    <i class="bi bi-person-badge me-1"></i> <span data-i18n-en="See Gabriel's design">Ver Diseño de Gabriel</span>
                                 </a>
                             </div>
                         </div>
@@ -448,13 +460,13 @@
                             </div>
                             
                             <p class="text-secondary small flex-grow-1">
-                                Mascota virtual para Android. Desarrollé el núcleo del minijuego de "Lluvia de Comida" y la conectividad online.
+                                <span data-i18n-en="Virtual pet for Android. I built the core of the &quot;Food Rain&quot; minigame and the online connectivity.">Mascota virtual para Android. Desarrollé el núcleo del minijuego de "Lluvia de Comida" y la conectividad online.</span>
                                 <br><br>
-                                <strong class="text-white">Mis Aportaciones:</strong>
+                                <strong class="text-white" data-i18n-en="My contributions:">Mis Aportaciones:</strong>
                                 <ul class="small text-secondary ps-3">
-                                    <li><strong>Control por Acelerómetro:</strong> Implementación de físicas y movimiento del personaje basado en la inclinación del dispositivo (Input System).</li>
-                                    <li><strong>Sistema de Ranking:</strong> Gestión de base de datos en tiempo real (Google Firebase) para la tabla de clasificación mundial.</li>
-                                    <li>Lógica de "High Score" persistente en la nube.</li>
+                                    <li data-i18n-html-en="&lt;strong&gt;Accelerometer controls:&lt;/strong&gt; physics and character movement based on device tilt (Input System)."><strong>Control por Acelerómetro:</strong> Implementación de físicas y movimiento del personaje basado en la inclinación del dispositivo (Input System).</li>
+                                    <li data-i18n-html-en="&lt;strong&gt;Ranking system:&lt;/strong&gt; real-time database (Google Firebase) for the global leaderboard."><strong>Sistema de Ranking:</strong> Gestión de base de datos en tiempo real (Google Firebase) para la tabla de clasificación mundial.</li>
+                                    <li data-i18n-html-en="Persistent cloud &quot;High Score&quot; logic.">Lógica de "High Score" persistente en la nube.</li>
                                 </ul>
                             </p>
 
@@ -466,7 +478,7 @@
 
                             <div class="d-grid gap-2">
                                 <a href="https://mangostudiourjc.itch.io/mioupet" target="_blank" class="btn btn-outline-light">
-                                    <i class="bi bi-phone me-2"></i> Descargar APK
+                                    <i class="bi bi-phone me-2"></i> <span data-i18n-en="Download APK">Descargar APK</span>
                                 </a>
                             </div>
                         </div>
@@ -481,8 +493,8 @@
             <div class="container my-5">
                 <div class="row mb-5 align-items-end">
                     <div class="col-lg-6">
-                        <h2 class="display-5">Laboratorio 3D</h2>
-                        <p class="text-secondary mb-0">Modelado, texturizado y optimización para tiempo real.</p>
+                        <h2 class="display-5" data-i18n-en="3D Laboratory">Laboratorio 3D</h2>
+                        <p class="text-secondary mb-0" data-i18n-en="Modeling, texturing and real-time optimization.">Modelado, texturizado y optimización para tiempo real.</p>
                     </div>
                 </div>
 
@@ -498,7 +510,7 @@
                         </model-viewer>
                         <div class="mt-3">
                             <h3 class="h4">Crystal Terrain</h3>
-                            <p class="text-secondary small">Terreno estilizado modelado y texturizado para render en tiempo real. Gira el modelo para verlo desde cualquier ángulo.</p>
+                            <p class="text-secondary small" data-i18n-en="Stylized terrain modeled and textured for real-time rendering. Drag the model to see it from any angle.">Terreno estilizado modelado y texturizado para render en tiempo real. Gira el modelo para verlo desde cualquier ángulo.</p>
                             <span class="tech-tag">Blender</span> <span class="tech-tag">Substance Painter</span>
                         </div>
                     </div>
@@ -514,7 +526,7 @@
                         </model-viewer>
                         <div class="mt-3">
                             <h3 class="h4">Brush Prop</h3>
-                            <p class="text-secondary small">Prop de pincel optimizado para tiempo real, con materiales PBR creados en Substance Painter.</p>
+                            <p class="text-secondary small" data-i18n-en="Brush prop optimized for real time, with PBR materials created in Substance Painter.">Prop de pincel optimizado para tiempo real, con materiales PBR creados en Substance Painter.</p>
                             <span class="tech-tag">Blender</span> <span class="tech-tag">Substance Painter</span>
                         </div>
                     </div>
@@ -524,7 +536,7 @@
 
         <section id="art2d" class="py-5 bg-black">
             <div class="container my-5">
-                <h2 class="display-5 mb-5 text-start">Concept & Ilustración</h2>
+                <h2 class="display-5 mb-5 text-start" data-i18n-en="Concept & Illustration">Concept & Ilustración</h2>
                 
                 <div class="gallery-grid">
                     
@@ -674,7 +686,7 @@
                     </a>
                 </div>
                 
-                <p class="m-0 text-secondary small">© 2026. Built with Code & Caffeine.</p>
+                <p class="m-0 text-secondary small" data-i18n-en="© 2026. Built with code & caffeine.">© 2026. Hecho con código y cafeína.</p>
             </div>
         </footer>
 
@@ -725,6 +737,52 @@
                 console.error("Error: No se encontró el lightbox en el HTML.");
             }
             
+
+            // ANIMACIONES AL HACER SCROLL + MENÚ ACTIVO
+            const revealTargets = document.querySelectorAll('section .container > *, .project-card, .gallery-item');
+            revealTargets.forEach(el => el.classList.add('reveal'));
+            const revealObserver = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            revealTargets.forEach(el => revealObserver.observe(el));
+
+            const navLinks = document.querySelectorAll('.navbar .nav-link');
+            const sectionObserver = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+                    }
+                });
+            }, { rootMargin: '-40% 0px -55% 0px' });
+            document.querySelectorAll('section[id]').forEach(sec => sectionObserver.observe(sec));
+
+            // SELECTOR DE IDIOMA ES / EN
+            const langToggle = document.getElementById('lang-toggle');
+            function setLanguage(lang) {
+                document.querySelectorAll('[data-i18n-en]').forEach(el => {
+                    if (!el.dataset.i18nEs) el.dataset.i18nEs = el.textContent.trim();
+                    el.textContent = lang === 'en' ? el.dataset.i18nEn : el.dataset.i18nEs;
+                });
+                document.querySelectorAll('[data-i18n-html-en]').forEach(el => {
+                    if (!el.dataset.i18nHtmlEs) el.dataset.i18nHtmlEs = el.innerHTML;
+                    el.innerHTML = lang === 'en' ? el.dataset.i18nHtmlEn : el.dataset.i18nHtmlEs;
+                });
+                document.documentElement.lang = lang;
+                langToggle.textContent = lang === 'en' ? 'ES' : 'EN';
+                try { localStorage.setItem('portfolio-lang', lang); } catch (e) {}
+            }
+            let savedLang = 'es';
+            try { savedLang = localStorage.getItem('portfolio-lang') || 'es'; } catch (e) {}
+            if (savedLang === 'en') setLanguage('en');
+            langToggle.addEventListener('click', () => {
+                setLanguage(document.documentElement.lang === 'en' ? 'es' : 'en');
+            });
+
             window.closeLightbox = function() {
                 lightbox.classList.remove('active');
                 // Restaurar scroll
