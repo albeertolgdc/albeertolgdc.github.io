@@ -565,7 +565,7 @@
                     <div class="gallery-item">
                         <div class="card border-0 shadow-sm" style="background-color: #1a1a1a; border: 1px solid #333;">
                             
-                            <div id="carouselPixelCollection" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                            <div id="carouselPixelCollection" class="carousel slide carousel-fade">
                                 <div class="carousel-inner">
                                     
                                     <div class="carousel-item active" data-bs-interval="2000">
@@ -609,10 +609,10 @@
                     
                                 </div>
                                 
-                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPixelCollection" data-bs-slide="prev">
+                                <button class="carousel-control-prev" type="button" id="carousel-prev" aria-label="Anterior">
                                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                                 </button>
-                                <button class="carousel-control-next" type="button" data-bs-target="#carouselPixelCollection" data-bs-slide="next">
+                                <button class="carousel-control-next" type="button" id="carousel-next" aria-label="Siguiente">
                                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                                 </button>
                             </div>
@@ -738,6 +738,28 @@
             langToggle.addEventListener('click', () => {
                 setLanguage(document.documentElement.lang === 'en' ? 'es' : 'en');
             });
+
+
+            // Carrusel de pixel art sin depender de Bootstrap
+            const carousel = document.getElementById('carouselPixelCollection');
+            if (carousel) {
+                const slides = carousel.querySelectorAll('.carousel-item');
+                let current = 0, timer = null;
+                function showSlide(index) {
+                    slides[current].classList.remove('active');
+                    current = (index + slides.length) % slides.length;
+                    slides[current].classList.add('active');
+                }
+                function restartAuto() {
+                    if (timer) clearInterval(timer);
+                    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                        timer = setInterval(() => showSlide(current + 1), 2500);
+                    }
+                }
+                document.getElementById('carousel-prev').addEventListener('click', e => { e.stopPropagation(); showSlide(current - 1); restartAuto(); });
+                document.getElementById('carousel-next').addEventListener('click', e => { e.stopPropagation(); showSlide(current + 1); restartAuto(); });
+                restartAuto();
+            }
 
             // Menú móvil sin depender de Bootstrap
             const navToggler = document.querySelector('.navbar-toggler');
