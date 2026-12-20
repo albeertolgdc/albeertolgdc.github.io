@@ -133,7 +133,7 @@
                 pointer-events: none; /* Permite hacer clic en la imagen a través del texto */
             }
 
-            .gallery-overlay h5 {
+            .gallery-overlay h3 {
                 font-size: 1.1rem;
                 margin: 0;
                 color: #fff;
@@ -228,10 +228,10 @@
                 </button>
                 <div class="collapse navbar-collapse" id="navbarContent">
                     <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#art3d">3D Lab</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#art2d">2D Gallery</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#gamedev">Game Dev</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gamedev">Proyectos UI</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#art3d">Laboratorio 3D</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#art2d">Concept & Ilustración</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
                     </ul>
                 </div>
             </div>
@@ -245,11 +245,11 @@
                 </h1>
                 
                 <p class="mt-4 text-uppercase text-secondary" style="letter-spacing: 3px; font-weight: 400; font-size: 0.9rem;">
-                    Weaving Code into Art • UI Design • 3D Worlds
+                    Technical UI Artist & Developer • UI Design • 3D Worlds
                 </p>
                 
-                <a href="#art3d" class="btn btn-outline-light mt-5 rounded-0 px-5 py-2" style="letter-spacing: 2px; font-size: 0.8rem;">
-                    ENTER GALLERY
+                <a href="#gamedev" class="btn btn-outline-light mt-5 rounded-0 px-5 py-2" style="letter-spacing: 2px; font-size: 0.8rem;">
+                    VER PROYECTOS UI
                 </a>
             </div>
         </header>
@@ -260,7 +260,7 @@
                     
                     <div class="col-lg-8 text-center">
                         <h2 class="h5 text-secondary text-uppercase mb-3" style="letter-spacing: 2px;">
-                            The Human Behind the Code
+                            La persona detrás del código
                         </h2>
                         
                         <div class="mb-4">
@@ -312,167 +312,19 @@
                         <a href="assets/docs/CV_Alberto_Lopez.pdf" target="_blank" class="btn btn-link text-white text-decoration-none border-bottom border-secondary pb-1">
                             Descargar CV Completo <i class="bi bi-arrow-right ms-2"></i>
                         </a>
+                        <div class="mt-4">
+                            <a href="mailto:alberto.lopezgdc@gmail.com" class="btn btn-light rounded-pill px-4 py-2">
+                                <i class="bi bi-envelope me-2"></i>Contactar para prácticas
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
         
-        <section id="art3d" class="py-5">
-            <div class="container my-5">
-                <div class="row mb-5 align-items-end">
-                    <div class="col-lg-6">
-                        <h2 class="display-5">3D Laboratory</h2>
-                        <p class="text-secondary mb-0">Modelado, texturizado y optimización para tiempo real.</p>
-                    </div>
-                </div>
-
-                <div class="row g-4">
-                    <div class="col-lg-6">
-                        <model-viewer 
-                            src="assets/models/TerrenoTexture.glb" 
-                            alt="Modelo 3D" 
-                            loading="lazy"
-                            camera-controls 
-                            auto-rotate 
-                            touch-action="pan-y">
-                        </model-viewer>
-                        <div class="mt-3">
-                            <h4>Crystal Terrain</h4>
-                            <span class="tech-tag">Blender</span> <span class="tech-tag">Substance Painter</span>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6">
-                        <model-viewer 
-                            src="assets/models/PincelFin.glb" 
-                            alt="Modelo 3D" 
-                            loading="lazy"
-                            camera-controls 
-                            auto-rotate 
-                            touch-action="pan-y">
-                        </model-viewer>
-                        <div class="mt-3">
-                            <h4>Brush Prop</h4>
-                            <span class="tech-tag">Blender</span> <span class="tech-tag">Substance Painter</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="art2d" class="py-5 bg-black">
-            <div class="container my-5">
-                <h2 class="display-5 mb-5 text-start">Concept & Illustration</h2>
-                
-                <div class="gallery-grid">
-                    
-                    <div class="gallery-item">
-                        <img src="assets/2D/Bonnie/conejito.jpg" alt="Bonnie Art">
-                        <div class="gallery-overlay">
-                            <h5>Bonnie</h5>
-                            <p>Character Sheet</p>
-                        </div>
-                    </div>
-
-                    <div class="gallery-item">
-                        <img src="assets/2D/Catpuccino/GabrielGDD.png" alt="Gabriel Design">
-                        <div class="gallery-overlay">
-                            <h5>Gabriel</h5>
-                            <p>Digital Illustration & Expressions</p>
-                        </div>
-                    </div>
-
-                    <div class="gallery-item">
-                        <img src="assets/2D/Pokemon.jpg" alt="Cel-Shading & Composition">
-                        <div class="gallery-overlay">
-                            <h5>IP Style Study</h5>
-                            <p>Cel-Shading & Composition</p>
-                        </div>
-                    </div>
-                    
-                    <div class="gallery-item">
-                        <div class="card border-0 shadow-sm" style="background-color: #1a1a1a; border: 1px solid #333;">
-                            
-                            <div id="carouselPixelCollection" class="carousel slide carousel-fade" data-bs-ride="carousel">
-                                <div class="carousel-inner">
-                                    
-                                    <div class="carousel-item active" data-bs-interval="2000">
-                                        <img src="assets/2D/mew-hd.jpg" class="d-block w-100" alt="Mew Concept" style="aspect-ratio: 1/1; object-fit: contain; background: #fcece8;">
-                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
-                                            <span class="badge bg-dark border border-secondary text-white-50">CONCEPT: ORGANIC</span>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item" data-bs-interval="2000">
-                                        <img src="assets/2D/pixelmew.jpg" class="d-block w-100" alt="Mew Pixel" style="aspect-ratio: 1/1; object-fit: contain; image-rendering: pixelated; background: #fcece8;">
-                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
-                                            <span class="badge bg-light text-dark fw-bold">ASSET: PIXEL ART</span>
-                                        </div>
-                                    </div>
-                    
-                                    <div class="carousel-item" data-bs-interval="2000">
-                                        <img src="assets/2D/pip-hd.jpg" class="d-block w-100" alt="Piplup Concept" style="aspect-ratio: 1/1; object-fit: contain; background: #dcbaba;">
-                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
-                                            <span class="badge bg-dark border border-secondary text-white-50">CONCEPT: GEOMETRIC</span>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item" data-bs-interval="2000">
-                                        <img src="assets/2D/pixelpup.jpg" class="d-block w-100" alt="Piplup Pixel" style="aspect-ratio: 1/1; object-fit: contain; image-rendering: pixelated; background: #dcbaba;">
-                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
-                                            <span class="badge bg-light text-dark fw-bold">ASSET: PIXEL ART</span>
-                                        </div>
-                                    </div>
-                    
-                                    <div class="carousel-item" data-bs-interval="2000">
-                                        <img src="assets/2D/mimi-hd.jpg" class="d-block w-100" alt="Mimikyu Concept" style="aspect-ratio: 1/1; object-fit: contain; background: #eaddfa;">
-                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
-                                            <span class="badge bg-dark border border-secondary text-white-50">CONCEPT: COMPLEX</span>
-                                        </div>
-                                    </div>
-                                    <div class="carousel-item" data-bs-interval="2000">
-                                        <img src="assets/2D/pixelmimi.jpg" class="d-block w-100" alt="Mimikyu Pixel" style="aspect-ratio: 1/1; object-fit: contain; image-rendering: pixelated; background: #eaddfa;">
-                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
-                                            <span class="badge bg-light text-dark fw-bold">ASSET: PIXEL ART</span>
-                                        </div>
-                                    </div>
-                    
-                                </div>
-                                
-                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPixelCollection" data-bs-slide="prev">
-                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                </button>
-                                <button class="carousel-control-next" type="button" data-bs-target="#carouselPixelCollection" data-bs-slide="next">
-                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                </button>
-                            </div>
-                            
-                        </div>
-                    </div>
-
-                    <div class="gallery-item">
-                        <img src="assets/2D/ForgottenMemories/room beauty.jpg" alt="Enviroment Design">
-                        <div class="gallery-overlay">
-                            <h5>Gracie's Bedroom</h5>
-                            <p>Enviroment Design</p>
-                        </div>
-                    </div>
-
-                    <div class="gallery-item">
-                        <img src="assets/2D/chicoherido.jpg" alt="Color Theory & Texture">
-                        <div class="gallery-overlay">
-                            <h5>Dramatic Lighting Study</h5>
-                            <p>Color Theory & Texture</p>
-                        </div>
-                    </div>
-                     
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
         <section id="gamedev" class="py-5">
             <div class="container my-5">
-                <h2 class="display-5 mb-5">Game Development</h2>
+                <h2 class="display-5 mb-5">UI & Desarrollo de juegos</h2>
                 <div class="row g-4">
                     
                     <div class="col-md-6">
@@ -490,7 +342,7 @@
                                 "></div>
 
                                 <img src="assets/UI.gif" 
-                                     alt="Catpuccino UI Flow" 
+                                     alt="Flujo de interfaz de Catpuccino: menús y HUD del simulador de cafetería" 
                                      class="img-fluid" 
                                      style="
                                         position: relative;
@@ -520,6 +372,10 @@
                             <div class="d-flex flex-column flex-grow-1">
                                 <p class="text-secondary small mb-3">
                                     Simulador de gestión de cafetería "Cozy" con mecánicas de Gachapón.
+                                </p>
+                                <p class="text-secondary small mb-3">
+                                    <strong class="text-white">El reto:</strong> adaptar mecánicas de gestión y gachapón a interfaces de un solo clic sin perder el tono acogedor.
+                                    <strong class="text-white">El resultado:</strong> un sistema de más de 20 pantallas con identidad visual pastel/cartoon, funcionando en Unity.
                                 </p>
                                 
                                 <strong class="text-white small mb-2">Mis Aportaciones:</strong>
@@ -564,7 +420,7 @@
                                 "></div>
 
                                 <img src="assets/MiouPet.gif" 
-                                     alt="MiouPet Gameplay" 
+                                     alt="Gameplay de MiouPet, mascota virtual para Android" 
                                      class="img-fluid" 
                                      style="
                                         position: relative;
@@ -620,6 +476,162 @@
             </div>
         </section>
 
+
+        <section id="art3d" class="py-5">
+            <div class="container my-5">
+                <div class="row mb-5 align-items-end">
+                    <div class="col-lg-6">
+                        <h2 class="display-5">Laboratorio 3D</h2>
+                        <p class="text-secondary mb-0">Modelado, texturizado y optimización para tiempo real.</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <model-viewer 
+                            src="assets/models/TerrenoTexture.glb" 
+                            alt="Modelo 3D interactivo de un terreno de cristal estilizado" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            touch-action="pan-y">
+                        </model-viewer>
+                        <div class="mt-3">
+                            <h3 class="h4">Crystal Terrain</h3>
+                            <p class="text-secondary small">Terreno estilizado modelado y texturizado para render en tiempo real. Gira el modelo para verlo desde cualquier ángulo.</p>
+                            <span class="tech-tag">Blender</span> <span class="tech-tag">Substance Painter</span>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <model-viewer 
+                            src="assets/models/PincelFin.glb" 
+                            alt="Modelo 3D interactivo de un pincel como prop de juego" 
+                            loading="lazy"
+                            camera-controls 
+                            auto-rotate 
+                            touch-action="pan-y">
+                        </model-viewer>
+                        <div class="mt-3">
+                            <h3 class="h4">Brush Prop</h3>
+                            <p class="text-secondary small">Prop de pincel optimizado para tiempo real, con materiales PBR creados en Substance Painter.</p>
+                            <span class="tech-tag">Blender</span> <span class="tech-tag">Substance Painter</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="art2d" class="py-5 bg-black">
+            <div class="container my-5">
+                <h2 class="display-5 mb-5 text-start">Concept & Ilustración</h2>
+                
+                <div class="gallery-grid">
+                    
+                    <div class="gallery-item">
+                        <img src="assets/2D/Bonnie/conejito.jpg" alt="Hoja de personaje de Bonnie con vistas y expresiones">
+                        <div class="gallery-overlay">
+                            <h3>Bonnie</h3>
+                            <p>Character Sheet</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/2D/Catpuccino/GabrielGDD.png" alt="Diseño de Gabriel, personaje de Catpuccino, con expresiones">
+                        <div class="gallery-overlay">
+                            <h3>Gabriel</h3>
+                            <p>Digital Illustration & Expressions</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/2D/Pokemon.jpg" alt="Estudio de cel-shading y composición con personajes Pokémon">
+                        <div class="gallery-overlay">
+                            <h3>IP Style Study</h3>
+                            <p>Cel-Shading & Composition</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <div class="card border-0 shadow-sm" style="background-color: #1a1a1a; border: 1px solid #333;">
+                            
+                            <div id="carouselPixelCollection" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    
+                                    <div class="carousel-item active" data-bs-interval="2000">
+                                        <img src="assets/2D/mew-hd.jpg" class="d-block w-100" alt="Concepto orgánico de Mew en ilustración" style="aspect-ratio: 1/1; object-fit: contain; background: #fcece8;">
+                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
+                                            <span class="badge bg-dark border border-secondary text-white-50">CONCEPT: ORGANIC</span>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" data-bs-interval="2000">
+                                        <img src="assets/2D/pixelmew.jpg" class="d-block w-100" alt="Mew convertido a asset de pixel art" style="aspect-ratio: 1/1; object-fit: contain; image-rendering: pixelated; background: #fcece8;">
+                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
+                                            <span class="badge bg-light text-dark fw-bold">ASSET: PIXEL ART</span>
+                                        </div>
+                                    </div>
+                    
+                                    <div class="carousel-item" data-bs-interval="2000">
+                                        <img src="assets/2D/pip-hd.jpg" class="d-block w-100" alt="Concepto geométrico de Piplup en ilustración" style="aspect-ratio: 1/1; object-fit: contain; background: #dcbaba;">
+                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
+                                            <span class="badge bg-dark border border-secondary text-white-50">CONCEPT: GEOMETRIC</span>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" data-bs-interval="2000">
+                                        <img src="assets/2D/pixelpup.jpg" class="d-block w-100" alt="Piplup convertido a asset de pixel art" style="aspect-ratio: 1/1; object-fit: contain; image-rendering: pixelated; background: #dcbaba;">
+                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
+                                            <span class="badge bg-light text-dark fw-bold">ASSET: PIXEL ART</span>
+                                        </div>
+                                    </div>
+                    
+                                    <div class="carousel-item" data-bs-interval="2000">
+                                        <img src="assets/2D/mimi-hd.jpg" class="d-block w-100" alt="Concepto complejo de Mimikyu en ilustración" style="aspect-ratio: 1/1; object-fit: contain; background: #eaddfa;">
+                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
+                                            <span class="badge bg-dark border border-secondary text-white-50">CONCEPT: COMPLEX</span>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item" data-bs-interval="2000">
+                                        <img src="assets/2D/pixelmimi.jpg" class="d-block w-100" alt="Mimikyu convertido a asset de pixel art" style="aspect-ratio: 1/1; object-fit: contain; image-rendering: pixelated; background: #eaddfa;">
+                                        <div class="carousel-caption d-none d-md-block p-1" style="bottom: 10px;">
+                                            <span class="badge bg-light text-dark fw-bold">ASSET: PIXEL ART</span>
+                                        </div>
+                                    </div>
+                    
+                                </div>
+                                
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPixelCollection" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselPixelCollection" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/2D/ForgottenMemories/room beauty.jpg" alt="Diseño de entorno del dormitorio de Gracie">
+                        <div class="gallery-overlay">
+                            <h3>Gracie's Bedroom</h3>
+                            <p>Environment Design</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="assets/2D/chicoherido.jpg" alt="Estudio de iluminación dramática, teoría del color y textura">
+                        <div class="gallery-overlay">
+                            <h3>Dramatic Lighting Study</h3>
+                            <p>Color Theory & Texture</p>
+                        </div>
+                    </div>
+                     
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
         <footer class="py-5 border-top border-secondary" style="background: #000;">
             <div class="container text-center">
                 <div class="d-flex justify-content-center align-items-center mb-4">
@@ -632,7 +644,7 @@
                 
                 <div class="mb-4 d-flex justify-content-center align-items-center gap-4">
                     
-                    <a href="https://github.com/albeertolgdc" target="_blank" class="text-secondary fs-4 transition-hover">
+                    <a href="https://github.com/albeertolgdc" target="_blank" class="text-secondary fs-4 transition-hover" aria-label="GitHub de Alberto López">
                         <i class="bi bi-github"></i>
                     </a>
                     
@@ -657,7 +669,7 @@
                         </svg>
                     </a>
                     
-                    <a href="mailto:alberto.lopezgdc@gmail.com" class="text-secondary fs-4 transition-hover">
+                    <a href="mailto:alberto.lopezgdc@gmail.com" class="text-secondary fs-4 transition-hover" aria-label="Enviar un correo a Alberto López">
                         <i class="bi bi-envelope"></i>
                     </a>
                 </div>
@@ -668,7 +680,7 @@
 
         <div id="art-lightbox" class="lightbox-overlay" onclick="closeLightbox()">
             <span class="lightbox-close">&times;</span>
-            <img id="lightbox-img" src="" alt="Full Art">
+            <img id="lightbox-img" src="" alt="Obra ampliada de la galería">
         </div>
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
